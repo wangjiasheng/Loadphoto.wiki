@@ -1,10 +1,11 @@
-1、MVN仓库地址
+### 1、MVN仓库地址
 maven 
 {
      url 'https://dl.bintray.com/314232332/maven'
 }
-2、引用方式 compile 'com.wjs.library:loadphoto:0.1@aar'
-3、加载本地图片         
+### 2、引用方式
+compile 'com.wjs.library:loadphoto:0.1@aar'
+### 3、加载本地图片         
         ImageView iv= (ImageView) findViewById(R.id.mImageView);
         ImageUtils urls=new ImageUtils(this);
         urls.setAliveTime(1000 * 60 * 60);//文件缓存声明周期
